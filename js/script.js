@@ -7,11 +7,19 @@ const menuButton = document.querySelector(".menu-btn");
 const navigation = document.querySelector(".nav-links");
 
 
-menuButton.addEventListener("click", function () {
+if (menuButton && navigation) {
 
-    navigation.classList.toggle("active");
+    menuButton.setAttribute("aria-expanded", "false");
 
-});
+    menuButton.addEventListener("click", function () {
+
+        const open = navigation.classList.toggle("active");
+
+        menuButton.setAttribute("aria-expanded", open ? "true" : "false");
+
+    });
+
+}
 
 
 /* =========================================
@@ -27,6 +35,12 @@ navigationLinks.forEach(function (link) {
     link.addEventListener("click", function () {
 
         navigation.classList.remove("active");
+
+        if (menuButton) {
+
+            menuButton.setAttribute("aria-expanded", "false");
+
+        }
 
     });
 
