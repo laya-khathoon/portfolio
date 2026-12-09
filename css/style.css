@@ -1174,3 +1174,29 @@ button:focus-visible {
     outline: 3px solid #171717;
     outline-offset: 3px;
 }
+
+
+/* =========================================
+   MOTION AND FOCUS
+========================================= */
+
+/* Readers who ask their system for less motion get a still page. */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* The menu button and form fields were easy to lose with the keyboard. */
+.menu-btn:focus-visible,
+.contact-form input:focus-visible,
+.contact-form textarea:focus-visible,
+.contact-form button:focus-visible {
+    outline: 2px solid #171717;
+    outline-offset: 3px;
+}
