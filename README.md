@@ -53,6 +53,16 @@ cd portfolio
 
 Open `index.html` in a browser, or open the folder in VS Code and use Live Server.
 
+## Deployment
+
+The site is published with GitHub Pages from the `main` branch, root folder, at
+https://laya-khathoon.github.io/portfolio/. HTTPS is enforced. Pushing to `main`
+publishes; there is no build step and no workflow file, because every page is
+plain HTML, CSS and JavaScript.
+
+Two older branches are kept for reference: `redesign-preview` and
+`backup-before-new-design`. Neither is published.
+
 ## Repository structure
 
 ```text
