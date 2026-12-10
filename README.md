@@ -107,3 +107,6 @@ Edit `index.html` to update:
 - Animations in the CSS and the inline script near the end of the file.
 
 The current Connect section links to social profiles; it does not contain a contact form. The older `contact.html` form has no message-delivery backend.
+
+When a project is redeployed to a new address, update the link in the card and in
+the matching `README.md` section so the two do not disagree.
