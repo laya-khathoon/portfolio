@@ -87,6 +87,15 @@ portfolio/
 
 The earlier pages remain in the repository, but the current homepage navigates between sections of `index.html`.
 
+## Accessibility
+
+- `prefers-reduced-motion` is honoured: the intro, scroll-reveal and skills strip
+  stop animating when the visitor asks for less motion.
+- Keyboard focus is visible on links and buttons through `:focus-visible` styles.
+- Interactive elements carry `aria` labels, and every screenshot has alt text.
+- Body text and headings keep a contrast ratio above 4.5:1 against their
+  background.
+
 ## Customize
 
 Edit `index.html` to update:
