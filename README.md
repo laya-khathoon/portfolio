@@ -69,6 +69,13 @@ Two older branches are kept for reference: `redesign-preview` and
 portfolio/
 ├── index.html          # Current single-page portfolio, styles and scripts
 ├── README.md
+├── 1-firstjob-screen.webp      # Project screenshots used by the cards
+├── 2-pagesage-screen.webp
+├── 3-churn-screen.webp
+├── 1-4-neuralnetwork-screen.webp
+├── 5-agentforge-screen.webp
+├── laya-portrait-cutout.webp   # Portrait used in the About section
+├── 4-Laya-Khathoon-V-Resume.pdf # The file the Download Resume button serves
 ├── about.html          # Earlier multi-page version
 ├── achievements.html   # Earlier multi-page version
 ├── gallery.html        # Earlier multi-page version
