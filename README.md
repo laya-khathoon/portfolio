@@ -24,7 +24,7 @@ The homepage separates deployed apps from in-progress builds:
 
 - FirstJob Agent, PageSage, Customer Churn Prediction, Neural Network Studio and AgentForge have app and code links.
 - Layalabs Forge Agent is a built VS Code coding-agent extension, submitted to Forge-a-thon (Round 1). It has a code link only, since it runs locally.
-- AgentForge is a separate Python agent with 16 tools, a live hosted demo and 279 automated tests.
+- AgentForge is a separate Python agent with 16 tools, a live hosted demo and 293 automated tests.
 - Student Performance Analysis, MindScribe and the planned deepfake-audio work are listed under More Projects.
 - Pharmacy Management System is a live Flask + MySQL group project (Vercel + TiDB Cloud) with app and code links.
 
