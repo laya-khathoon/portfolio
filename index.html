@@ -16,6 +16,8 @@ body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.7 Montserrat,
 h1,h2,h3,h4{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.1;margin:0}
 a{color:inherit}img{max-width:100%}
 .w{width:100%;max-width:1120px;margin:auto;padding:0 28px}
+.skip{position:absolute;left:-9999px;top:0;z-index:40;background:var(--tan);color:#1a0f08;padding:10px 18px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none}
+.skip:focus{left:12px;top:12px}
 .prog{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--tan);transform-origin:left;transform:scaleX(0);z-index:30}
 nav.bar{position:sticky;top:0;z-index:20;background:#0a0706e6;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff10}
 .bar .w{display:flex;align-items:center;height:68px}
@@ -122,6 +124,7 @@ footer{padding:30px 0 44px;color:var(--mut);font-size:12px;letter-spacing:.08em;
 .int>div{transition:padding-left .3s}.int>div:hover{padding-left:8px}
 .btn:active{transform:scale(.98)}
 </style></head><body>
+<a class="skip" href="#work">Skip to the projects</a>
 <div class="prog" id="pg" aria-hidden="true"></div><nav class="bar"><div class="w"><a class="logo" href="#top"><b>L</b>Laya Khathoon</a>
 <button class="burger" aria-label="Menu" aria-expanded="false" id="bg">&#9776;</button>
 <div class="menu" id="mn"><a href="#work">Work</a><a href="#hackathons">Hackathons</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#connect">Contact</a></div></div></nav>
