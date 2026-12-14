@@ -15,7 +15,7 @@ The current portfolio is a single scrolling page with a cream-and-dark colour pa
 - Skills, dated internships, hackathon participation and learning milestones.
 - Responsive layouts for smaller screens.
 - Staged intro animations, scroll-reveal effects, a scrolling skills strip and hover effects.
-- Reduced-motion support and visible keyboard-focus styles.
+- Reduced-motion support and visible keyboard-focus styles, plus a skip link on the homepage.
 - Direct links to GitHub and LinkedIn.
 
 ## Projects and milestones
@@ -24,7 +24,7 @@ The homepage separates deployed apps from in-progress builds:
 
 - FirstJob Agent, PageSage, Customer Churn Prediction, Neural Network Studio and AgentForge have app and code links.
 - Layalabs Forge Agent is a built VS Code coding-agent extension, submitted to Forge-a-thon (Round 1). It has a code link only, since it runs locally.
-- AgentForge is a separate Python agent with 16 tools, a live hosted demo and 293 automated tests.
+- AgentForge is a separate Python agent with 22 tools, a live hosted demo and 348 automated tests.
 - Student Performance Analysis, MindScribe and the planned deepfake-audio work are listed under More Projects.
 - Pharmacy Management System is a live Flask + MySQL group project (Vercel + TiDB Cloud) with app and code links.
 
