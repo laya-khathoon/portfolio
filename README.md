@@ -32,7 +32,7 @@ Hackathons have their own section: Code for a Billion (submitted), Forge-a-thon 
 
 Learning separates the completed One Million Prompters course and the completed Walmart Advanced Software Engineering simulation on Forage from enrollment in YUVA AI for All. A simulation is not employment.
 
-FirstJob Agent, PageSage and Customer Churn Prediction use cropped screenshots of their live app interfaces, captured without personal data. The Forge Agent uses a labelled text panel rather than a simulated screenshot. The portrait area is reserved for a personal photo. Free-hosted demos may sleep between visits.
+FirstJob Agent, PageSage and Customer Churn Prediction use cropped screenshots of their live app interfaces, captured without personal data. The Forge Agent uses a labelled text panel rather than a simulated screenshot. Free-hosted demos may sleep between visits.
 
 ## Built with
 
@@ -74,7 +74,6 @@ portfolio/
 ├── 3-churn-screen.webp
 ├── 1-4-neuralnetwork-screen.webp
 ├── 5-agentforge-screen.webp
-├── laya-portrait-cutout.webp   # Portrait used in the About section
 ├── 4-Laya-Khathoon-V-Resume.pdf # The file the Download Resume button serves
 ├── about.html          # Earlier multi-page version
 ├── achievements.html   # Earlier multi-page version
