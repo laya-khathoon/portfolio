@@ -1200,3 +1200,44 @@ button:focus-visible {
     outline: 2px solid #171717;
     outline-offset: 3px;
 }
+
+
+/* =========================================
+   ANCHORS AND READING COMFORT
+========================================= */
+
+/* Jumping to a section must not tuck its heading under the sticky header. */
+section[id],
+main[id] {
+    scroll-margin-top: 96px;
+}
+
+/* Long headings break in a balanced way instead of leaving one word alone. */
+h1,
+h2,
+h3 {
+    text-wrap: balance;
+}
+
+/* A keyboard user's first Tab goes past the menu, not through it. */
+.skip {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: #171717;
+    color: #f5f4ef;
+    padding: 10px 16px;
+    border-radius: 0 0 8px 0;
+    z-index: 2000;
+}
+
+.skip:focus {
+    left: 0;
+}
+
+/* The page you are on is marked in the menu, not only by memory. */
+.nav-links a[aria-current="page"] {
+    color: #171717;
+    border-bottom: 2px solid #7d9800;
+    padding-bottom: 2px;
+}
