@@ -91,6 +91,12 @@ The earlier pages remain in the repository, but the current homepage navigates b
 - `prefers-reduced-motion` is honoured: the intro, scroll-reveal and skills strip
   stop animating when the visitor asks for less motion.
 - Keyboard focus is visible on links and buttons through `:focus-visible` styles.
+- Each inner page starts with a skip link, so the first Tab goes past the menu
+  and straight to the content.
+- The page you are on is marked with `aria-current="page"` in the menu and
+  underlined, so the menu says where you are instead of relying on memory.
+- Jumping to a section leaves room above the heading for the sticky header
+  (`scroll-margin-top`), so a heading never lands underneath it.
 - Interactive elements carry `aria` labels, and every screenshot has alt text.
 - Body text and headings keep a contrast ratio above 4.5:1 against their
   background.
