@@ -955,6 +955,14 @@ nav {
 }
 
 
+.form-note {
+    margin: 4px 0 18px;
+    color: var(--muted, #b5a898);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
 #form-message {
     font-weight: bold;
 

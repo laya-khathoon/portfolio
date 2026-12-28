@@ -48,50 +48,6 @@ navigationLinks.forEach(function (link) {
 
 
 /* =========================================
-   CONTACT FORM
-========================================= */
-
-const contactForm =
-    document.querySelector("#contactForm");
-
-
-if (contactForm) {
-
-    contactForm.addEventListener("submit", function (event) {
-
-        event.preventDefault();
-
-
-        const name =
-            document.querySelector("#name").value;
-
-
-        const message =
-            document.querySelector("#form-message");
-
-
-        if (name.trim() === "") {
-
-            message.textContent =
-                "Please enter your name.";
-
-            return;
-
-        }
-
-
-        message.textContent =
-            "Thank you, " + name +
-            "! Your message has been received.";
-
-        contactForm.reset();
-
-    });
-
-}
-
-
-/* =========================================
    SCROLL ANIMATION
 ========================================= */
 
