@@ -6,7 +6,11 @@ My personal portfolio as a Computer Science student, sharing the machine learnin
 
 ## Overview
 
-The current portfolio is a single scrolling page with a cream-and-dark colour palette, large typography and navigation links to Work, Hackathons, Learning, Expertise, About and Connect.
+The current portfolio is a set of static pages (home, about, achievements,
+gallery, contact) with a cream-and-dark colour palette, large typography and
+navigation links to Work, Hackathons, Learning, Expertise, About and Connect.
+Every page is plain HTML with one stylesheet and one script, so it opens from
+the filesystem or GitHub Pages with no build step.
 
 ### Features
 
@@ -17,6 +21,9 @@ The current portfolio is a single scrolling page with a cream-and-dark colour pa
 - Staged intro animations, scroll-reveal effects, a scrolling skills strip and hover effects.
 - Reduced-motion support and visible keyboard-focus styles, plus a skip link on the homepage.
 - Direct links to GitHub and LinkedIn.
+- A contact page that points at those links instead of a form: there is no
+  mailbox behind the site, and a form that cannot deliver a message would
+  quietly lose it.
 
 ## Projects and milestones
 
