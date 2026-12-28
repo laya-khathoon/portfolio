@@ -57,7 +57,7 @@ const animatedElements =
     );
 
 
-const observer = new IntersectionObserver(
+const observer = canAnimate ? new IntersectionObserver(
 
     function (entries) {
 
@@ -80,10 +80,30 @@ const observer = new IntersectionObserver(
         threshold: 0.15
     }
 
-);
+) : null;
+
+
+// A visitor who asked for less motion gets the content as it is: nothing is
+// hidden and nothing slides. The same happens on a browser without
+// IntersectionObserver, where the fade would never run and the cards would
+// stay invisible.
+const reduceMotion =
+    window.matchMedia &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+
+const canAnimate =
+    !reduceMotion &&
+    "IntersectionObserver" in window;
 
 
 animatedElements.forEach(function (element) {
+
+    if (!canAnimate) {
+
+        return;
+
+    }
 
     element.style.opacity = "0";
 
