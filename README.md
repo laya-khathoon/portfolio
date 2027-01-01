@@ -14,6 +14,8 @@ the filesystem or GitHub Pages with no build step.
 
 ### Features
 
+- `sitemap.xml` lists every page with a `lastmod` date, so a search engine can tell which pages changed.
+
 - Project cards with descriptions, real live-app screenshots where available, and links to source code.
 - A near-top Download Resume button with a current one-page PDF. The website copy omits phone number and location.
 - Skills, dated internships, hackathon participation and learning milestones.
